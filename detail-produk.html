@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detail Produk - Aksa Film</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">AKSA FILM</a>
+            <div id="nav-list">
+                <a href="index.html" class="nav-content">Home</a>
+                <a href="detail-produk.html" class="nav-content">Pesan Sekarang</a>
+                
+                <div class="nav-dropdown-container">
+                    <a href="#footer" class="nav-content dropdown-link">About</a>
+                    <ul type="none" class="nav-dropdown">
+                        <li><a href="/kontak">Kontak</a></li>
+                        <li><a href="/karier">Karier</a></li>
+                        <li><a href="/kebijakan-privasi">Kebijakan Privasi</a></li>
+                        <li><a href="/syarat-ketentuan">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="main-section section-card">
+            <h2 id="text-detail">Detail Pemesanan</h2>
+            
+            <div class="product-images">
+                <div class="image-wrapper">
+                    <img src="images/sony.jpg" alt="Paket A">
+                    <h3 class="image-text">Paket A - Kamera Vlogging</h3>
+                </div>
+                <div class="image-wrapper">
+                    <img src="images/drone.jpg" alt="Paket B">
+                    <h3 class="image-text">Paket B - Drone Videografi</h3>
+                </div>
+            </div>
+
+            <form action="#" method="post" class="order-form">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:
+                        <input type="text" id="nama" name="nama" required>
+                    </label>
+                    
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:
+                        <input type="email" id="email" name="email" required>
+                    </label>
+                    
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Nomor Telepon:
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10,14}" required>
+                    </label>
+                    
+                    <small>Format: 081234567890</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Sewa:
+                        <input type="date" id="tanggal" name="tanggal" required>
+                    </label>
+                    
+                </div>
+
+                <div class="form-group">
+                    <label for="paket">Pilih Paket Sewa:</label>
+                    <select id="paket" name="paket" required>
+                        <option value="">-- Pilih Paket --</option>
+                        <option value="paket-a">Paket A - Kamera Vlogging</option>
+                        <option value="paket-b">Paket B - Drone Videografi</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="catatan">Catatan Tambahan (opsional):</label>
+                    <textarea id="catatan" name="catatan" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="syarat" name="syarat" required>
+                    Saya menyetujui <a href="#">Syarat & Ketentuan</a>
+                </div>
+
+                <button type="submit" class="submit-button">Pesan Sekarang</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4 class="brand-name-footer">Aksa Film</h4>
+                <p>Menciptakan cerita visual yang beresonansi dan meninggalkan kesan mendalam. Kami mengubah ide menjadi sinema.</p>
+            </div>
+            <div id="footer-sec">
+                <div class="footer-column">
+                    <h4>Jelajahi</h4>
+                    <ul>
+                        <li><a href="/beranda">Beranda</a></li>
+                        <li><a href="/portofolio">Portofolio</a></li>
+                        <li><a href="/layanan">Layanan</a></li>
+                        <li><a href="/tentang">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="/kontak">Kontak</a></li>
+                        <li><a href="/karier">Karier</a></li>
+                        <li><a href="/kebijakan-privasi">Kebijakan Privasi</a></li>
+                        <li><a href="/syarat-ketentuan">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Terhubung Dengan Kami</h4>
+                    <p>halo@aksafilm.com<br>+62 812 3456 7890</p>
+                </div>
+            </div>
+                
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Aksa Film. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
